@@ -1,0 +1,3 @@
+- Search feature
+  - Look for similar words, not just exact matches
+  - Highlight matches in search results
